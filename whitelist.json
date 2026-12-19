@@ -1,6 +1,7 @@
 {
-    "whitelist": [
-        "1234567890",
-        "0987654321"
-    ]
+  "version": 1,
+  "updated": "2026-12-19",
+  "note": "PREMED access list. allow = game PlaceIds that may run PREMED. ban = hard-blocked ids.",
+  "allow": [],
+  "ban": []
 }
